@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CheckEnergyCost",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CheckEnergyCost",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Battle/Script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
